@@ -54,6 +54,9 @@
     "stream-buffers": "^3.0.2",
     "uninstall": "^0.0.0"
   },
+  "overrides": {
+    "unzipper": "0.12.4"
+  },
   "devDependencies": {
     "@istanbuljs/nyc-config-typescript": "^1.0.2",
     "@types/archiver": "^5.3.2",
